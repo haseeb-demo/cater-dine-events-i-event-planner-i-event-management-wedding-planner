@@ -1,0 +1,9 @@
+# /Cater Dine Events I Event Planner I Event Management ! Wedding Planner/
+
+Canonical Origin: https://haseeb-demo.github.io/cater-dine-events-i-event-planner-i-event-management-wedding-planner
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/cater-dine-events-i-event-planner-i-event-management-wedding-planner/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/cater-dine-events-i-event-planner-i-event-management-wedding-planner/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/cater-dine-events-i-event-planner-i-event-management-wedding-planner/robots.txt): Crawler rules and permissions.
